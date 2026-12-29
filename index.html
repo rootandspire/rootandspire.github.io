@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Root &amp; Spire — 隱私權政策 | Privacy Policy</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f5;
+            --card-bg: #ffffff;
+            --soft-bg: #eef5f0;
+            --text-main: #1d2621;
+            --text-muted: #5c6b63;
+            --accent: #2d8a5b;
+            --accent-hover: #236e48;
+            --border: #d8e3dc;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #0e141b;
+                --card-bg: #161f29;
+                --soft-bg: #1c2836;
+                --text-main: #edf2f4;
+                --text-muted: #94a3b8;
+                --accent: #52b788;
+                --accent-hover: #74c69d;
+                --border: #2a394a;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 36px 40px;
+            border-radius: 14px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            border: 1px solid var(--border);
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 26px;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        h1 { margin: 0; font-size: 1.75rem; }
+        h2 {
+            font-size: 1.22rem;
+            margin-top: 28px;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+        p, li { font-size: 0.98rem; }
+        ul { padding-left: 22px; margin-top: 6px; }
+        li { margin-bottom: 6px; }
+        a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        a:hover { text-decoration: underline; }
+        code {
+            background: var(--soft-bg);
+            border: 1px solid var(--border);
+            padding: 1px 6px;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+        .callout {
+            background: var(--soft-bg);
+            border-left: 4px solid var(--accent);
+            padding: 14px 16px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+        .callout strong { color: var(--accent); }
+        .lang-btn {
+            background: var(--accent);
+            color: #0b1410;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: background 0.15s ease;
+        }
+        .lang-btn:hover { background: var(--accent-hover); }
+        .meta { color: var(--text-muted); font-size: 0.9rem; margin-top: 4px; }
+        .hidden { display: none; }
+        @media (max-width: 600px) {
+            body { padding: 12px; }
+            .container { padding: 22px 20px; }
+            h1 { font-size: 1.45rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div>
+            <h1 id="page-title">隱私權政策</h1>
+            <div class="meta">
+                <span>Root &amp; Spire（靈根尖塔）</span> · <span>Developer: nT</span>
+            </div>
+        </div>
+        <button class="lang-btn" onclick="toggleLang()" id="lang-toggle">Switch to English</button>
+    </div>
+
+    <!-- 繁體中文版本 -->
+    <div id="content-zh">
+        <p class="meta">生效日期：2026 年 12 月 29 日</p>
+        <p>感謝您遊玩由 <strong>nT</strong>（以下簡稱「我們」）開發的應用程式 <strong>Root &amp; Spire（靈根尖塔）</strong>（以下簡稱「本遊戲」）。我們重視您的隱私，本隱私權政策旨在清楚說明本遊戲收集哪些資料、為何收集、如何保護，以及您如何申請刪除資料。</p>
+
+        <div class="callout">
+            <strong>零強制廣告與無廣告追蹤承諾：</strong>本遊戲<strong>不包含</strong>任何廣告 SDK（未使用 Google AdMob 或其他廣告聯播網），<strong>不會</strong>收集廣告識別碼（Advertising ID），也<strong>不會</strong>販售或向資料經紀商分享您的個人資料。
+        </div>
+
+        <h2>1. 我們收集的資訊與用途</h2>
+        <p>為維持雲端存檔、防範進度遺失、驗證內購收據及提供玩家客服支援，本遊戲僅收集以下最小必要資訊：</p>
+        <ul>
+            <li><strong>玩家客服 ID 與識別碼：</strong>遊戲會於本機自動產生一組隨機<strong>玩家客服 ID</strong>（格式如 <code>RS-XXXX-XXXX</code>）與隨機裝置安裝識別碼（<code>deviceId</code>）。若您主動選擇登入 Google Play 遊戲服務（GPGS），我們也會關聯您的 Google Play 遊戲玩家 ID（<code>gpgsPlayerId</code>），僅用於雲端存檔同步與跨裝置衝突排解。</li>
+            <li><strong>匿名遊戲進度摘要（客服與平衡診斷）：</strong>在正式版本中，本遊戲會定期（約每 15 分鐘或於關鍵進度時）透過加密 HTTPS 連線同步基本進度摘要，包含 App 版本、平台、語言設定、世界樹階段、最高樓層、等級、轉生次數、貨幣數量、遊玩／離線時長、系統時間異常狀態及已擁有禮包 SKU。此資料不包含您的真實姓名、電子郵件或精確位置。</li>
+            <li><strong>主動上傳之客服存檔快照（選用）：</strong>僅在您親自於遊戲內「設定 → 上傳存檔快照給客服」主動點擊上傳時，本遊戲才會將您當前的存檔複本與選填問題描述傳送至客服後端以利排查問題（上傳前會自動遮蔽內部驗證密鑰）。</li>
+            <li><strong>應用程式內購買（IAP）驗證紀錄：</strong>當您透過 Google Play 購買選購禮包時，我們會紀錄購買項目代碼（SKU）、Google Play 訂單編號（Order ID）、購買權杖（Purchase Token）、價格顯示文字與時間戳記，以透過 Google Play 開發者 API 驗證收據並協助恢復購買與客服查詢。我們<strong>絕不</strong>收集或儲存您的信用卡號、銀行帳戶或完整付款資訊。</li>
+            <li><strong>系統時間驗證與本機提醒：</strong>為確保離線收益計算公平，應用程式會透過輕量 HTTPS 請求讀取伺服器標準 UTC 時間標頭（不傳送個人資料）。晨露、神龕與離線上限提醒完全透過您裝置內的本機排程鬧鐘觸發，無遠端推播伺服器或推播權杖。</li>
+        </ul>
+
+        <h2>2. 第三方服務提供商</h2>
+        <p>本遊戲使用以下受信任的基礎設施與平台服務（本遊戲不使用 AdMob 或 Firebase）：</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play 服務與 Google Play 遊戲服務 (Saved Games)</a> — 選用雲端存檔同步</li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Billing（計費系統）</a> — 處理選購應用程式內購買與購買恢復</li>
+            <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a> — 加密後端資料庫與 Edge Functions，用於儲存玩家客服 ID 摘要、收據驗證紀錄及玩家主動上傳之客服快照</li>
+        </ul>
+
+        <h2>3. 資料安全與保存期限</h2>
+        <p>本遊戲所有網路傳輸均使用 HTTPS / TLS 加密，後端資料庫全面啟用列級安全防護（Row-Level Security, RLS），不開放公開直接存取。遊戲存檔主要保存於您的裝置本機與（若您啟用）您的 Google Play 遊戲雲端空間；客服後端資料僅於提供遊戲運作、玩家支援及法規／會計保存義務所需期間內保留。</p>
+
+        <h2 id="data-deletion">4. 資料刪除與您的權利</h2>
+        <p>您可隨時透過以下方式管理或刪除您的資料：</p>
+        <ul>
+            <li><strong>本機遊戲資料：</strong>可隨時於遊戲內「設定 → 重置遊戲」，或在 Android 系統設定中清除應用程式儲存空間／解除安裝本遊戲。</li>
+            <li><strong>Google Play 遊戲雲端存檔：</strong>可前往 Android「Play 遊戲」App → 設定 →「刪除 Play 遊戲帳戶和資料」移除雲端存檔。</li>
+            <li><strong>刪除客服後端與進度摘要資料（Supabase）：</strong>請寄信至 <a href="mailto:iandev491@gmail.com?subject=Data%20Deletion%20Request%20-%20Root%20%26%20Spire">iandev491@gmail.com</a>，主旨註明「<strong>Data Deletion Request - Root &amp; Spire</strong>」，並附上遊戲內「設定 → 玩家客服 ID」顯示的 <code>RS-XXXX-XXXX</code> 代碼。我們將於 <strong>14 天內</strong>永久刪除您的玩家摘要紀錄與已上傳之客服存檔快照（依法令、稅務或防詐欺義務須保留之最小交易紀錄除外）。</li>
+        </ul>
+
+        <h2>5. 兒童隱私</h2>
+        <p>本遊戲並非專為 13 歲以下（或您所在司法管轄區法定同意年齡以下）兒童設計，我們不會在知情的情況下收集兒童的個人識別資訊。若您認為您的孩子在未經同意下向我們提供了資料，請立即與我們聯繫，我們將盡速刪除相關資訊。</p>
+
+        <h2>6. 隱私權政策之修訂</h2>
+        <p>我們可能會配合遊戲功能更新或法規需求修訂本隱私權政策。任何更新將發布於此頁面並更新上方「生效日期」，建議您定期查閱。</p>
+
+        <h2>7. 聯絡我們</h2>
+        <p>如果您對本隱私權政策、帳號客服或資料刪除有任何疑問，歡迎透過以下方式聯繫我們：</p>
+        <ul>
+            <li>電子郵件：<a href="mailto:iandev491@gmail.com">iandev491@gmail.com</a></li>
+            <li>官方 Discord 社群：<a href="https://discord.gg/gYeTVzmYW" target="_blank" rel="noopener noreferrer">https://discord.gg/gYeTVzmYW</a></li>
+        </ul>
+    </div>
+
+    <!-- 英文版本 -->
+    <div id="content-en" class="hidden">
+        <p class="meta">Effective Date: December 29, 2026</p>
+        <p>Thank you for playing <strong>Root &amp; Spire</strong> ("the Game"), developed by <strong>nT</strong> ("we," "us," or "our"). We respect your privacy and have written this Privacy Policy to clearly explain what data the Game collects, why it is used, how it is protected, and how you can request deletion.</p>
+
+        <div class="callout">
+            <strong>Zero Forced Ads &amp; No Ad Tracking:</strong> The Game contains <strong>no advertising SDKs</strong> (no Google AdMob or third-party ad networks), does <strong>not</strong> collect your Advertising ID, and <strong>never sells or shares</strong> personal data with ad brokers.
+        </div>
+
+        <h2>1. Information We Collect and How We Use It</h2>
+        <p>To support optional Cloud Save, prevent save loss, verify Google Play purchase receipts, and assist players with support requests, the Game collects only the following minimal data:</p>
+        <ul>
+            <li><strong>Player Support ID &amp; Identifiers:</strong> The Game generates a random <strong>Player Support ID</strong> (e.g., <code>RS-XXXX-XXXX</code>) and a random per-install identifier (<code>deviceId</code>). If you choose to sign in to Google Play Games Services (GPGS), your Google Play Games Player ID (<code>gpgsPlayerId</code>) is also associated solely for Cloud Save synchronization and cross-device conflict resolution.</li>
+            <li><strong>Anonymous Gameplay Progress Summary (Support Telemetry):</strong> In live builds, the Game periodically syncs a lightweight progress summary over encrypted HTTPS (about once every 15 minutes or on key milestones), including app version, platform, language, tree stage, highest floor, level, prestiges, currency totals, active/offline playtime, clock-skew flag, and owned pack SKUs. This does not include your real name, email address, or precise location.</li>
+            <li><strong>Optional Support Save Snapshots:</strong> A full copy of your game save is uploaded <strong>only</strong> if you explicitly tap <em>"Upload Save for Support"</em> in Settings (internal auth secrets are automatically redacted before storage) so we can help diagnose bugs or recovery requests.</li>
+            <li><strong>In-App Purchase (IAP) Verification Records:</strong> When you purchase optional packs through Google Play Billing, we record the product SKU, Google Play Order ID, purchase token, formatted price, and timestamp to verify receipts via the Google Play Developer API and support purchase restoration. We <strong>never</strong> collect or store your credit card number, bank account, or Google billing details.</li>
+            <li><strong>Time Verification &amp; Local Notifications:</strong> To keep offline progress fair, the app performs lightweight HTTPS header checks against standard Google connectivity endpoints to verify UTC time (no personal data sent). Optional Morning Dew, Shrine, and Offline Cap reminders run purely via local on-device Android alarms with no remote push server or push tokens.</li>
+        </ul>
+
+        <h2>2. Third-Party Service Providers</h2>
+        <p>The Game relies on the following trusted infrastructure providers (we do not use AdMob or Firebase):</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services &amp; Google Play Games Services (Saved Games)</a> — optional cloud save synchronization</li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Billing</a> — secure in-app purchase processing and restoration</li>
+            <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a> — encrypted backend database and Edge Functions powering Player Support ID summaries, purchase receipt verification, and user-initiated support snapshots</li>
+        </ul>
+
+        <h2>3. Data Security and Retention</h2>
+        <p>All network traffic is encrypted in transit using HTTPS / TLS. Our backend database enforces strict Row-Level Security (RLS) with zero direct public database access. Your save primarily resides locally on your device and (if enabled) in your Google Play Games Cloud Save. Support telemetry and snapshots are retained only as long as needed to operate the Game, provide player support, and comply with legal or accounting requirements for purchase records.</p>
+
+        <h2 id="data-deletion-en">4. Data Deletion and Your Rights</h2>
+        <p>You can manage or delete your data at any time:</p>
+        <ul>
+            <li><strong>Local Device Data:</strong> Use <em>Settings → Reset Game</em> inside the app, or clear the app's storage / uninstall the Game in your Android device settings.</li>
+            <li><strong>Google Play Games Cloud Save:</strong> Open the Android <em>Play Games</em> app → <em>Settings</em> → <em>Delete Play Games account &amp; data</em> to remove cloud save data.</li>
+            <li><strong>Backend Support &amp; Telemetry Data (Supabase):</strong> Email <a href="mailto:iandev491@gmail.com?subject=Data%20Deletion%20Request%20-%20Root%20%26%20Spire">iandev491@gmail.com</a> with the subject <strong>"Data Deletion Request - Root &amp; Spire"</strong> and include your <strong>Player Support ID</strong> (<code>RS-XXXX-XXXX</code>, shown under <em>Settings → Player Support ID</em>). We will permanently delete your player summary record and any uploaded support save snapshots within <strong>14 days</strong> (excluding minimal transaction records where retention is required by law, tax, or fraud-prevention obligations).</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The Game is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with data without parental consent, please contact us and we will promptly delete it.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy as the Game evolves or legal requirements change. Updates will be posted on this page with a revised "Effective Date."</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions, support requests, or privacy inquiries, please contact us:</p>
+        <ul>
+            <li>Email: <a href="mailto:iandev491@gmail.com">iandev491@gmail.com</a></li>
+            <li>Official Discord Community: <a href="https://discord.gg/gYeTVzmYW" target="_blank" rel="noopener noreferrer">https://discord.gg/gYeTVzmYW</a></li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    let currentLang = 'zh';
+    function applyLang(lang) {
+        const zhDiv = document.getElementById('content-zh');
+        const enDiv = document.getElementById('content-en');
+        const btn = document.getElementById('lang-toggle');
+        const title = document.getElementById('page-title');
+
+        if (lang === 'en') {
+            zhDiv.classList.add('hidden');
+            enDiv.classList.remove('hidden');
+            btn.textContent = '切換為繁體中文';
+            title.textContent = 'Privacy Policy';
+            document.documentElement.lang = 'en';
+            currentLang = 'en';
+        } else {
+            enDiv.classList.add('hidden');
+            zhDiv.classList.remove('hidden');
+            btn.textContent = 'Switch to English';
+            title.textContent = '隱私權政策';
+            document.documentElement.lang = 'zh-Hant';
+            currentLang = 'zh';
+        }
+    }
+    function toggleLang() {
+        applyLang(currentLang === 'zh' ? 'en' : 'zh');
+    }
+    (function initLang() {
+        let targetLang = 'zh';
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const q = (params.get('lang') || '').toLowerCase();
+            if (q === 'en' || q === 'en-us') {
+                targetLang = 'en';
+            } else if (q === 'zh' || q === 'zh-tw' || q === 'zh-hant') {
+                targetLang = 'zh';
+            } else {
+                const navLang = (navigator.language || '').toLowerCase();
+                if (navLang && !navLang.startsWith('zh')) targetLang = 'en';
+            }
+        } catch (e) {}
+        applyLang(targetLang);
+        if (window.location.hash === '#data-deletion') {
+            const el = document.getElementById(targetLang === 'en' ? 'data-deletion-en' : 'data-deletion');
+            if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+        }
+    })();
+</script>
+
+</body>
+</html>
